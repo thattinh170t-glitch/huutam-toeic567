@@ -48,4 +48,4 @@ Dạng câu (`type`) của các câu mới được gán tự động theo từ 
 - Đã sửa: 4 lỗi tách chữ trong lời giải (n ghĩa, t rở, H ành, E valuation), thêm xuống dòng giữa A./B./C./D. ở 35 lời giải, điền `sub` cho 48 câu còn trống, đổi `type` 7 câu (5 câu từ loại → từ vựng, 2 câu từ vựng → ngữ pháp), đổi `sub` 2 câu (p5-406065 → Trạng từ, p5-406093 → Danh từ).
 - Giữ nguyên các lời giải dài hơn bản web (thêm nghĩa các lựa chọn, mục Từ vựng).
 - Còn lưu ý: p5-406132 có `sub` "Mệnh đề quan hệ" nhưng thực chất là mệnh đề danh từ (how to V), chưa có sub phù hợp trong danh sách. Stem cụt số ở cả web lẫn ngân hàng: p5-405156, p5-405185, p5-406093.
-
+sdf
